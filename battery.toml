@@ -1,0 +1,8 @@
+# Pass this same file to both processes with --battery-config battery.toml
+capacity_wh = 100
+move_wh_per_m = 0.25
+idle_wh_per_s = 0.02
+charge_wh_per_s = 12
+low_pct = 25
+resume_pct = 85
+reserve_pct = 3
