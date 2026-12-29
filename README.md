@@ -7,6 +7,8 @@ Simulated warehouse robots controlled by a fleet service over MQTT, using
 - Collision avoidance and deadlock recovery
 - Battery simulation with automatic charging
 
+![alt text](image.png)
+
 ## Installation
 
 You need Python 3.12+, [uv](https://docs.astral.sh/uv/) and
